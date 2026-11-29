@@ -33,13 +33,11 @@ function Page() {
       </PageHead>
       <ServiceAssistant initialDevice={device ?? ""} />
       <section className="mx-auto grid max-w-6xl gap-4 px-5 md:grid-cols-2 lg:grid-cols-3">
-        {s.services.map(([title, desc], index) =>
-          icons[index] === "motorcycle" ? null : (
-            <IconCard key={title} title={title} icon={icons[index] ?? "repair"}>
-              {desc}
-            </IconCard>
-          ),
-        )}
+        {s.services.map(([title, desc], index) => (
+          <IconCard key={title} title={title} icon={icons[index] ?? "repair"}>
+            {desc}
+          </IconCard>
+        ))}
       </section>
       <section className="mx-auto mt-16 max-w-6xl px-5">
         <h2 className="text-3xl font-bold">{s.howItWorks}</h2>

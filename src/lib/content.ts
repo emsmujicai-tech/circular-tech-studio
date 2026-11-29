@@ -562,8 +562,8 @@ const nb: SiteContent = {
     ],
     service: {
       tag: "Service",
-      title: "Service av elektronikk, elsykler, sparkesykler og motorsykler",
-      text: "En feil er ikke slutten – vi feilsøker og reparerer bærbare PC-er, stasjonære PC-er, mobiltelefoner, elektriske sparkesykler, sykler og motorsykler.",
+      title: "Service av elektronikk, elsykler, sparkesykler og elektriske motorsykler",
+      text: "En feil er ikke slutten – vi feilsøker og reparerer bærbare PC-er, stasjonære PC-er, mobiltelefoner, elektriske sparkesykler, sykler og elektriske motorsykler.",
       link: "Se service",
     },
     it: {
@@ -594,13 +594,13 @@ const nb: SiteContent = {
     checks: ["Testede enheter", "Lave priser", "Rask avtale og henting"],
     repair: {
       title: "Enheten er defekt eller virker ikke?",
-      text: "Vi utfører service av bærbare PC-er, stasjonære PC-er, nettbrett og mobiltelefoner, samt reparasjon av elektriske sparkesykler, sykler og motorsykler.",
+      text: "Vi utfører service av bærbare PC-er, stasjonære PC-er, nettbrett og mobiltelefoner, samt reparasjon av elektriske sparkesykler, sykler og elektriske motorsykler.",
       button: "Se service",
     },
   },
   servis: {
     kicker: "Service",
-    title: "Service av elektronikk, elsykler, sparkesykler og motorsykler",
+    title: "Service av elektronikk, elsykler, sparkesykler og elektriske motorsykler",
     lead: "En defekt enhet behøver ikke være slutten. Vi kontrollerer, feilsøker og reparerer – med et tydelig pristilbud før arbeidet startes.",
     howItWorks: "Slik fungerer servicen",
     services: [
@@ -621,8 +621,8 @@ const nb: SiteContent = {
         "Service av drivverk, motor og batteri, samt innstilling og regelmessig vedlikehold.",
       ],
       [
-        "Service av motorsykler og motorer",
-        "Regelmessig service, mekaniske reparasjoner, feilsøking og klargjøring for kontroll.",
+        "Service av elektriske motorsykler",
+        "Service og feilsøking av elektriske motorsykler.",
       ],
       [
         "Oppgradering av PC",
@@ -1148,8 +1148,8 @@ const en: SiteContent = {
     ],
     service: {
       tag: "Service",
-      title: "Electronics, e-scooter, e-bike and motorcycle service",
-      text: "A breakdown isn't the end — we diagnose and repair laptops, desktops, phones, electric scooters, bikes and motorcycles.",
+      title: "Electronics, e-scooter, e-bike and electric motorcycle service",
+      text: "A breakdown isn't the end — we diagnose and repair laptops, desktops, phones, electric scooters, bikes and electric motorcycles.",
       link: "See service",
     },
     it: {
@@ -1180,13 +1180,13 @@ const en: SiteContent = {
     checks: ["Tested devices", "Low prices", "Fast deal and pickup"],
     repair: {
       title: "Device broken or not working?",
-      text: "We service laptops, desktops, tablets and phones, and repair electric scooters, bikes and motorcycles.",
+      text: "We service laptops, desktops, tablets and phones, and repair electric scooters, bikes and electric motorcycles.",
       button: "See service",
     },
   },
   servis: {
     kicker: "Service",
-    title: "Electronics, e-scooter, e-bike and motorcycle service",
+    title: "Electronics, e-scooter, e-bike and electric motorcycle service",
     lead: "A broken device doesn't have to be the end. We inspect, diagnose and repair — with a clear quote before any work starts.",
     howItWorks: "How the service works",
     services: [
@@ -1207,8 +1207,8 @@ const en: SiteContent = {
         "Drive system, motor and battery service, plus tuning and regular maintenance.",
       ],
       [
-        "Motorcycle and engine service",
-        "Regular service, mechanical repairs, diagnostics and preparation for inspection.",
+        "Electric motorcycle service",
+        "Service and diagnostics for electric motorcycles.",
       ],
       ["PC upgrades", "Faster drive, more memory, cleaning and speed-ups for older builds."],
     ],
